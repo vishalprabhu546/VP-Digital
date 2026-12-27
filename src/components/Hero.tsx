@@ -107,24 +107,19 @@ export default function Hero() {
           </div>
           <a href={waLink("Hi Vishal! I saw your VP Digital website and I want to discuss a project.")}
             target="_blank" rel="noopener noreferrer"
-            className="mt-3 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-zinc-900 shadow-lg transition hover:brightness-110">
+            className="mt-3 hidden items-center gap-2 rounded-full bg-[#25D366] md:inline-flex px-6 py-3 text-sm font-bold text-zinc-900 shadow-lg transition hover:brightness-110">
             <MessageCircle className="h-5 w-5" /> Chat on WhatsApp
           </a>
         </motion.div>
 
         <motion.div style={{ opacity: hintOpacity }}
-          className="absolute bottom-5 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-1 text-white/70">
+          className="absolute bottom-5 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-1 text-white/70 md:flex">
           <span className="text-[11px] font-semibold uppercase tracking-[0.25em]">Scroll</span>
           <ChevronDown className="h-5 w-5 animate-bounce" />
         </motion.div>
 
-        <a href="#websites"
-          className="absolute bottom-36 left-4 z-10 rounded-full border border-white/30 bg-black/50 px-4 py-2 text-xs font-semibold text-white backdrop-blur transition hover:bg-black/80 md:bottom-24 md:left-auto md:right-8">
-          Skip intro ↓
-        </a>
-
         {pct < 100 && (
-          <div className="absolute bottom-5 left-4 z-10 rounded-full bg-black/50 px-3 py-1.5 text-[11px] font-medium text-zinc-300 backdrop-blur sm:left-8">
+          <div className="absolute bottom-[8.75rem] left-4 z-10 rounded-full bg-black/50 px-3 py-1.5 text-[11px] font-medium text-zinc-300 backdrop-blur md:bottom-5 md:left-8">
             Loading animation… {pct}%
           </div>
         )}

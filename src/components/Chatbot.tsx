@@ -216,7 +216,7 @@ export default function Chatbot() {
     <>
       {!open && (
         <button onClick={startChat} aria-label="Chat with Vishal's assistant"
-          className="fixed bottom-20 right-4 z-[60] flex items-center gap-2 rounded-full bg-purple-600 py-3.5 pl-4 pr-5 font-bold text-white shadow-2xl shadow-purple-600/40 transition hover:bg-purple-500 md:bottom-6 md:right-6">
+          className="fixed bottom-[4.75rem] right-4 z-[60] flex items-center gap-2 rounded-full bg-purple-600 py-3.5 pl-4 pr-5 font-bold text-white shadow-2xl shadow-purple-600/40 transition hover:bg-purple-500 md:bottom-6 md:right-6">
           <span className="relative flex h-3 w-3">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-300 opacity-75" />
             <span className="relative inline-flex h-3 w-3 rounded-full bg-emerald-400" />

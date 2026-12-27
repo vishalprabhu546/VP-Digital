@@ -2,9 +2,9 @@
 
 import { useState } from "react";
 import { ArrowRight, CheckCircle2, AlertCircle } from "lucide-react";
-import { EMAIL } from "@/lib/site";
+import { EMAIL, waLink } from "@/lib/site";
 
-type State = "idle" | "sending" | "sent" | "error";
+type State = "idle" | "sending" | "sent" | "slow" | "error";
 
 export default function ContactForm() {
   const [state, setState] = useState<State>("idle");
@@ -12,11 +12,15 @@ export default function ContactForm() {
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (state === "sending") return;
     setState("sending");
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), 10000);
     try {
       const res = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
+        signal: controller.signal,
         body: JSON.stringify({
           ...form,
           _subject: `New Portfolio Inquiry from ${form.name}`,
@@ -25,11 +29,17 @@ export default function ContactForm() {
         }),
       });
       const data = await res.json().catch(() => null);
-      if (!res.ok || (data && data.success === false)) throw new Error("send failed");
+      if (!res.ok || data?.success === false || data?.success === "false") {
+        throw new Error("send failed");
+      }
       setState("sent");
       setForm({ name: "", email: "", message: "" });
-    } catch {
-      setState("error");
+    } catch (err) {
+      // FormSubmit sometimes delivers the email but responds very slowly.
+      // After 10s, stop the endless "Sending…" state and offer WhatsApp.
+      setState(err instanceof DOMException && err.name === "AbortError" ? "slow" : "error");
+    } finally {
+      window.clearTimeout(timer);
     }
   };
 
@@ -67,6 +77,19 @@ export default function ContactForm() {
             onChange={(e) => setForm({ ...form, message: e.target.value })}
             className={`${input} resize-none`} />
         </div>
+
+        {state === "slow" && (
+          <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm font-medium text-amber-800" role="status">
+            <p>Your inquiry may already have been received — the email service is taking longer than usual to confirm.</p>
+            <a
+              href={waLink(`Hi Vishal, I just sent an inquiry from your website.\n\nName: ${form.name}\nEmail: ${form.email}\nWhat I need: ${form.message}`)}
+              target="_blank" rel="noreferrer"
+              className="mt-3 inline-flex rounded-lg bg-emerald-600 px-4 py-2 font-bold text-white hover:bg-emerald-500"
+            >
+              Also send it on WhatsApp
+            </a>
+          </div>
+        )}
 
         {state === "error" && (
           <div className="flex items-start gap-2 rounded-xl border border-red-200 bg-red-50 p-4 text-sm font-medium text-red-700" role="alert">

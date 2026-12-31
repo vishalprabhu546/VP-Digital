@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   applicationName: "Prabhu Pixels",
   authors: [{ name: "Vishal Prabhu" }],
   creator: "Vishal Prabhu",
+  verification: {
+    google: "041Lt1MpyBSxKr8wgwtf30cIOFWNcdlcqXifBrukN5w",
+  },
   alternates: {
     canonical: `${SITE_URL}/`,
   },

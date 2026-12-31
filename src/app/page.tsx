@@ -14,7 +14,7 @@ const WEB_PROJECTS = [
   {
     title: "VP Digital — this website",
     kind: "Portfolio · VP Digital",
-    desc: "My own freelance site. The rotating hero you just scrolled through is built frame-by-frame in code — no video file, pure interactive frontend.",
+    desc: "My own freelance site — a masked-name photo hero, fast loading and built to turn visitors into inquiries.",
     href: "https://vishal-psi-sand.vercel.app",
     cta: "View live site",
   },
@@ -60,22 +60,6 @@ function SectionHead({ eyebrow, title, sub, dark }: { eyebrow: string; title: st
   );
 }
 
-function QuoteCTA({ dark, title, text, waMsg }: { dark?: boolean; title: string; text: string; waMsg: string }) {
-  return (
-    <div className={`flex flex-col items-start justify-between gap-6 rounded-3xl border p-7 sm:p-9 md:flex-row md:items-center ${
-      dark ? "border-zinc-800 bg-zinc-900/60" : "border-purple-200 bg-purple-600 text-white shadow-2xl shadow-purple-600/25"
-    }`}>
-      <div className="max-w-2xl">
-        <h3 className={`text-2xl font-black sm:text-3xl ${dark ? "text-white" : "text-white"}`}>{title}</h3>
-        <p className={`mt-2 text-lg ${dark ? "text-zinc-300" : "text-purple-50"}`}>{text}</p>
-      </div>
-      <a href={waLink(waMsg)} target="_blank" rel="noopener noreferrer"
-        className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#25D366] px-7 py-4 font-bold text-zinc-900 transition hover:brightness-110">
-        <MessageCircle className="h-5 w-5" /> Ask for a quote on WhatsApp
-      </a>
-    </div>
-  );
-}
 
 export default function Home() {
   return (
@@ -140,7 +124,7 @@ export default function Home() {
           </div>
 
           <h3 className="mb-6 text-2xl font-black">Websites I&apos;ve built</h3>
-          <div className="mb-14 grid items-stretch gap-5 md:grid-cols-3">
+          <div className="grid items-stretch gap-5 md:grid-cols-3">
             {WEB_PROJECTS.map((p) => (
               <article key={p.title} className="flex h-full flex-col rounded-3xl border border-zinc-200 bg-white p-7 shadow-lg shadow-zinc-200/50">
                 <p aria-hidden={!p.kind} className="min-h-8 text-[11px] font-bold uppercase leading-4 tracking-[0.12em] text-purple-600">{p.kind || "\u00A0"}</p>
@@ -153,10 +137,6 @@ export default function Home() {
               </article>
             ))}
           </div>
-
-          <QuoteCTA title="Want a website like this?"
-            text="Every project is different, so message me what you need and I'll give you a quote on WhatsApp before we start."
-            waMsg="Hi Vishal! I need a website. Can you give me a quote?" />
         </div>
       </section>
 
@@ -186,10 +166,7 @@ export default function Home() {
           <p className="mb-6 text-sm text-zinc-400">Note: These videos are compressed for fast loading, so the quality may look lower here. For better-quality viewing, please visit my Instagram.</p>
           <VideoGallery videos={VIDEOS} />
 
-          <QuoteCTA dark title="Want reels like these?"
-            text="Single reel or a monthly pack — message me what you need and I'll give you a quote on WhatsApp before we start."
-            waMsg="Hi Vishal! I need video editing. Can you give me a quote?" />
-          <div className="mt-8 text-center">
+          <div className="text-center">
             <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-purple-600 via-pink-500 to-orange-400 px-8 py-4 text-base font-extrabold text-white shadow-lg shadow-pink-500/40 ring-2 ring-white/20 transition hover:brightness-110">
               For more videos, visit my Instagram

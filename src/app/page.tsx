@@ -137,6 +137,14 @@ export default function Home() {
               </article>
             ))}
           </div>
+
+          <div className="mt-10 text-center">
+            <a href={waLink("Hi Vishal! I want a website like these. Please share details.")}
+              target="_blank" rel="noopener noreferrer"
+              className="inline-flex max-w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-8 py-4 text-base font-extrabold text-zinc-900 shadow-lg shadow-green-500/30 transition hover:brightness-110">
+              <MessageCircle className="h-5 w-5 shrink-0" /> Want a website like these? Contact me
+            </a>
+          </div>
         </div>
       </section>
 

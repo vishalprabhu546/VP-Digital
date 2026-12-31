@@ -6,20 +6,20 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vishal-psi-sand.vercel.app"),
-  title: "VP Digital — Vishal Prabhu | Websites & Video Editing",
+  title: "Prabhu Pixels — Vishal Prabhu | Websites & Video Editing",
   description:
     "Vishal Prabhu builds websites that bring customers and edits reels that stop the scroll. Web development + video editing for businesses, creators and brands — working with clients everywhere, fully online.",
   openGraph: {
-    title: "VP Digital — Vishal Prabhu | Websites & Video Editing",
+    title: "Prabhu Pixels — Vishal Prabhu | Websites & Video Editing",
     description:
       "Websites that bring customers. Reels that stop the scroll. One person, both skills — message on WhatsApp to start.",
     type: "website",
     locale: "en_IN",
-    images: [{ url: "/logo.png", width: 600, height: 600, alt: "VP Digital logo" }],
+    images: [{ url: "/logo.png", width: 600, height: 600, alt: "Prabhu Pixels logo" }],
   },
   twitter: {
     card: "summary",
-    title: "VP Digital — Vishal Prabhu | Websites & Video Editing",
+    title: "Prabhu Pixels — Vishal Prabhu | Websites & Video Editing",
     description: "Websites that bring customers. Reels that stop the scroll.",
     images: ["/logo.png"],
   },

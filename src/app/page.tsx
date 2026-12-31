@@ -12,8 +12,8 @@ import { waLink, INSTAGRAM, LINKEDIN, EMAIL_LINK } from "@/lib/site";
 
 const WEB_PROJECTS = [
   {
-    title: "VP Digital — this website",
-    kind: "Portfolio · VP Digital",
+    title: "Prabhu Pixels — this website",
+    kind: "Portfolio · Prabhu Pixels",
     desc: "My own freelance site — a masked-name photo hero, fast loading and built to turn visitors into inquiries.",
     href: "https://vishal-psi-sand.vercel.app",
     cta: "View live site",
@@ -67,8 +67,8 @@ export default function Home() {
       <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#0b0b10]/85 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 sm:px-12 lg:px-10">
           <a href="#" className="flex items-center gap-2.5">
-            <Image src="/logo.png" alt="VP Digital logo" width={36} height={36} className="rounded-lg border border-white/15" />
-            <span className="text-base font-black uppercase tracking-widest text-white">VP Digital</span>
+            <Image src="/logo.png" alt="Prabhu Pixels logo" width={36} height={36} className="rounded-lg border border-white/15" />
+            <span className="text-base font-black uppercase tracking-widest text-white">Prabhu Pixels</span>
           </a>
           <nav className="hidden items-center gap-7 text-[15px] font-semibold text-zinc-200 md:flex">
             <a href="#websites" className="transition hover:text-purple-300">Websites</a>
@@ -76,7 +76,7 @@ export default function Home() {
             <a href="#about" className="transition hover:text-purple-300">About</a>
             <a href="#contact" className="transition hover:text-purple-300">Contact</a>
           </nav>
-          <a href={waLink("Hi Vishal! I saw your VP Digital website.")}
+          <a href={waLink("Hi Vishal! I saw your Prabhu Pixels website.")}
             target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-2.5 text-sm font-bold text-zinc-900 transition hover:brightness-110 sm:px-5">
             <MessageCircle className="h-4 w-4" /> WhatsApp
@@ -215,8 +215,8 @@ export default function Home() {
             </ul>
           </div>
           <div className="flex flex-col items-center rounded-3xl bg-[#0b0b10] p-10 text-center">
-            <Image src="/logo.png" alt="VP Digital shield logo" width={180} height={180} className="drop-shadow-[0_0_25px_rgba(168,85,247,0.45)]" />
-            <p className="mt-6 text-2xl font-black uppercase tracking-widest text-white">VP Digital</p>
+            <Image src="/logo.png" alt="Prabhu Pixels shield logo" width={180} height={180} className="drop-shadow-[0_0_25px_rgba(168,85,247,0.45)]" />
+            <p className="mt-6 text-2xl font-black uppercase tracking-widest text-white">Prabhu Pixels</p>
             <p className="mt-2 max-w-sm text-zinc-400">Websites that bring customers. Reels that stop the scroll. One person, both skills.</p>
             <a href={waLink("Hi Vishal! I want to work with you.")}
               target="_blank" rel="noopener noreferrer"
@@ -233,7 +233,7 @@ export default function Home() {
             <SectionHead eyebrow="Contact" title="Let's build something exceptional"
               sub="Fastest way: WhatsApp. Or send the form and I'll reply within 24 hours." />
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <a href={waLink("Hi Vishal! I saw your VP Digital website and I want to discuss a project.")}
+              <a href={waLink("Hi Vishal! I saw your Prabhu Pixels website and I want to discuss a project.")}
                 target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] px-7 py-4 font-bold text-zinc-900 transition hover:brightness-110">
                 <MessageCircle className="h-5 w-5" /> WhatsApp me
@@ -263,9 +263,9 @@ export default function Home() {
       <footer className="bg-[#0b0b10] pb-12 pt-12 text-zinc-400">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 text-center sm:px-12 lg:px-10 md:flex-row md:text-left">
           <div className="flex items-center gap-3">
-            <Image src="/logo.png" alt="VP Digital logo" width={44} height={44} />
+            <Image src="/logo.png" alt="Prabhu Pixels logo" width={44} height={44} />
             <div>
-            <p className="text-base font-black uppercase tracking-widest text-white">Vishal Prabhu · VP Digital</p>
+            <p className="text-base font-black uppercase tracking-widest text-white">Vishal Prabhu · Prabhu Pixels</p>
             <p className="mt-1 text-sm">Websites + video editing for businesses, creators and brands.</p>
             </div>
           </div>

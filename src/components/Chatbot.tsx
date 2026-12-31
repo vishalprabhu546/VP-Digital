@@ -5,7 +5,7 @@ import { MessageCircle, X, Send, Bot } from "lucide-react";
 import { waLink, INSTAGRAM, EMAIL_LINK } from "@/lib/site";
 
 /**
- * VP Digital assistant — guided chat for the preview.
+ * Prabhu Pixels assistant — guided chat for the preview.
  * To plug in a real AI later, replace `respond()` with an API call that
  * returns the same { text, quickReplies } shape; UI/state stay unchanged.
  */
@@ -76,7 +76,7 @@ function respond(
   }
   if (/^(hi|hello|hey|namaste|good (morning|afternoon|evening))\b/.test(t) && t.split(/\s+/).length <= 4) {
     return {
-      text: "Hello! I'm Vishal's assistant. Are you looking for a website, or video editing?",
+      text: "Hello! I'm the Prabhu Pixels assistant. Are you looking for a website, or video editing?",
       quickReplies: ["I need a Website", "I need Video Editing", "Get a quote"],
       nextStep: stay,
       lead: next,
@@ -177,7 +177,7 @@ export default function Chatbot() {
     setOpen(true);
     if (msgs.length === 0) {
       botSay(
-        "Hi! 👋 I'm Vishal's assistant. Before you talk to Vishal, I can answer questions and note down what you need.\n\nAre you looking for a website, or video editing?",
+        "Hi! 👋 I'm the Prabhu Pixels assistant. Before you talk to Vishal, I can answer questions and note down what you need.\n\nAre you looking for a website, or video editing?",
         ["I need a Website", "I need Video Editing", "Get a quote", "How it works"]
       );
       setStep("service");
@@ -186,7 +186,7 @@ export default function Chatbot() {
 
   const summaryLink = () =>
     waLink(
-      `Hi Vishal! I'm ${lead.name ?? ""}. I need: ${lead.service ?? "a project"}.\nProject details: ${lead.details ?? ""}\n(Sent via the VP Digital website assistant)`
+      `Hi Vishal! I'm ${lead.name ?? ""}. I need: ${lead.service ?? "a project"}.\nProject details: ${lead.details ?? ""}\n(Sent via the Prabhu Pixels website assistant)`
     );
 
   const send = (raw: string) => {
@@ -196,7 +196,7 @@ export default function Chatbot() {
     setMsgs((m) => [...m, { from: "user", text }]);
 
     if (text === "Send to Vishal on WhatsApp" || text === "Just WhatsApp him") {
-      window.open(text === "Just WhatsApp him" ? waLink("Hi Vishal! I saw your VP Digital website.") : summaryLink(), "_blank");
+      window.open(text === "Just WhatsApp him" ? waLink("Hi Vishal! I saw your Prabhu Pixels website.") : summaryLink(), "_blank");
       botSay("Opening WhatsApp… Vishal will take it from there. Anything else I can help with?", ["Get a quote", "Start again"]);
       return;
     }
@@ -215,7 +215,7 @@ export default function Chatbot() {
   return (
     <>
       {!open && (
-        <button onClick={startChat} aria-label="Chat with Vishal's assistant"
+        <button onClick={startChat} aria-label="Chat with Prabhu Pixels assistant"
           className="fixed bottom-5 right-4 z-[60] flex h-[3.25rem] w-[3.25rem] items-center justify-center gap-2 rounded-full bg-purple-600 font-bold text-white shadow-2xl shadow-purple-600/40 transition hover:bg-purple-500 md:bottom-6 md:right-6 md:h-auto md:w-auto md:py-3.5 md:pl-4 md:pr-5">
           <span className="relative hidden h-3 w-3 md:flex">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-300 opacity-75" />
@@ -227,13 +227,13 @@ export default function Chatbot() {
 
       {open && (
         <div className="fixed inset-x-3 bottom-3 z-[60] flex max-h-[72vh] flex-col overflow-hidden rounded-3xl border border-zinc-200 bg-white shadow-2xl sm:inset-x-auto sm:right-6 sm:w-[380px] md:bottom-6"
-          role="dialog" aria-label="Chat with Vishal's assistant">
+          role="dialog" aria-label="Chat with Prabhu Pixels assistant">
           <div className="flex items-center gap-3 bg-[#0b0b10] px-5 py-4 text-white">
             <span className="flex h-10 w-10 items-center justify-center rounded-full bg-purple-600">
               <Bot className="h-6 w-6" />
             </span>
             <div className="flex-1">
-              <p className="font-extrabold leading-tight">Vishal&apos;s Assistant</p>
+              <p className="font-extrabold leading-tight">Prabhu Pixels Assistant</p>
               <p className="text-xs text-zinc-300">Automated assistant · replies instantly</p>
             </div>
             <button onClick={() => setOpen(false)} aria-label="Close chat"

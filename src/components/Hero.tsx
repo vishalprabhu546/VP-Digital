@@ -41,7 +41,7 @@ export default function Hero() {
             <Clapperboard className="h-5 w-5 shrink-0" /> Need Video Editing
           </a>
         </div>
-        <a href={waLink("Hi Vishal! I saw your VP Digital website and I want to discuss a project.")}
+        <a href={waLink("Hi Vishal! I saw your Prabhu Pixels website and I want to discuss a project.")}
           target="_blank" rel="noopener noreferrer"
           className="mt-3 hidden items-center gap-2 rounded-full bg-[#25D366] px-6 py-3 text-sm font-bold text-zinc-900 shadow-lg transition hover:brightness-110 md:inline-flex">
           <MessageCircle className="h-5 w-5" /> Chat on WhatsApp

@@ -6,7 +6,7 @@ import { waLink } from "@/lib/site";
 export default function Hero() {
   return (
     <section className="relative h-[100dvh] min-h-[600px] w-full overflow-hidden bg-[#0b0b10] sm:h-[100dvh] sm:min-h-[640px] md:h-screen md:min-h-0">
-      <h1 className="sr-only">Vishal Prabhu</h1>
+      <h1 className="sr-only">Prabhu Pixels — Vishal Prabhu, Websites &amp; Video Editing</h1>
       {/* Single hero image for mobile, tablet and laptop; wider screens crop wider */}
       <img src="/hero/hero-chatgpt-mobile-full.webp" alt="" aria-hidden="true"
         className="absolute inset-0 h-full w-full scale-110 object-cover brightness-[0.72] blur-xl md:hidden" />
@@ -14,7 +14,7 @@ export default function Hero() {
         <source media="(max-width: 767px)" srcSet="/hero/hero-chatgpt-mobile-full.webp" />
         <img
           src="/hero/hero-chatgpt.webp"
-          alt="Vishal Prabhu"
+          alt="Vishal Prabhu — Prabhu Pixels, websites and video editing"
           fetchPriority="high"
           className="absolute inset-0 h-full w-full object-cover object-[50%_50%] sm:object-contain sm:object-[50%_10%] md:object-cover md:object-[50%_42%] lg:object-[50%_55%]"
         />

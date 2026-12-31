@@ -216,17 +216,17 @@ export default function Chatbot() {
     <>
       {!open && (
         <button onClick={startChat} aria-label="Chat with Vishal's assistant"
-          className="fixed bottom-[4.75rem] right-4 z-[60] flex items-center gap-2 rounded-full bg-purple-600 py-3.5 pl-4 pr-5 font-bold text-white shadow-2xl shadow-purple-600/40 transition hover:bg-purple-500 md:bottom-6 md:right-6">
-          <span className="relative flex h-3 w-3">
+          className="fixed bottom-5 right-4 z-[60] flex h-[3.25rem] w-[3.25rem] items-center justify-center gap-2 rounded-full bg-purple-600 font-bold text-white shadow-2xl shadow-purple-600/40 transition hover:bg-purple-500 md:bottom-6 md:right-6 md:h-auto md:w-auto md:py-3.5 md:pl-4 md:pr-5">
+          <span className="relative hidden h-3 w-3 md:flex">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-300 opacity-75" />
             <span className="relative inline-flex h-3 w-3 rounded-full bg-emerald-400" />
           </span>
-          <MessageCircle className="h-5 w-5" /> Chat with us
+          <MessageCircle className="h-6 w-6 md:h-5 md:w-5" /> <span className="hidden md:inline">Chat with us</span>
         </button>
       )}
 
       {open && (
-        <div className="fixed inset-x-3 bottom-[4.5rem] z-[60] flex max-h-[72vh] flex-col overflow-hidden rounded-3xl border border-zinc-200 bg-white shadow-2xl sm:inset-x-auto sm:right-6 sm:w-[380px] md:bottom-6"
+        <div className="fixed inset-x-3 bottom-3 z-[60] flex max-h-[72vh] flex-col overflow-hidden rounded-3xl border border-zinc-200 bg-white shadow-2xl sm:inset-x-auto sm:right-6 sm:w-[380px] md:bottom-6"
           role="dialog" aria-label="Chat with Vishal's assistant">
           <div className="flex items-center gap-3 bg-[#0b0b10] px-5 py-4 text-white">
             <span className="flex h-10 w-10 items-center justify-center rounded-full bg-purple-600">

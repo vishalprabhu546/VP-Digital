@@ -75,27 +75,28 @@ export default function Hero() {
 
   return (
     <div ref={wrapRef} className="relative h-[220vh] bg-[#0b0b10]">
-      <div className="sticky top-0 h-screen w-full overflow-hidden">
+      <div className="sticky top-0 h-[100dvh] w-full overflow-hidden md:h-screen">
         <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0b0b10] via-transparent to-black/40" />
+        <div className="absolute inset-x-0 bottom-0 h-[72%] bg-gradient-to-t from-black/85 via-black/45 to-transparent md:hidden" />
 
         <motion.div
           style={{ opacity: textOpacity, y: textY }}
-          className="relative z-10 flex h-full flex-col items-center justify-end px-6 pb-36 sm:px-12 lg:px-10 text-center sm:pb-28"
+          className="relative z-10 flex h-full flex-col items-center justify-end px-6 pb-24 sm:px-12 lg:px-10 text-center sm:pb-28"
         >
-          <p className="mb-3 rounded-full border border-white/25 bg-black/40 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-purple-200 backdrop-blur sm:text-sm">
+          <p className="mb-4 max-w-[19rem] rounded-full border border-white/25 bg-black/55 px-4 py-2 text-[11px] font-semibold uppercase leading-relaxed tracking-[0.16em] text-purple-100 backdrop-blur sm:mb-3 sm:max-w-none sm:bg-black/40 sm:py-1.5 sm:text-sm sm:tracking-[0.2em] sm:text-purple-200">
             Websites + Video Editing · Working online, everywhere
           </p>
-          <h1 className="text-5xl font-black uppercase leading-[0.95] tracking-tight text-white sm:text-7xl lg:text-8xl">
+          <h1 className="text-[3.4rem] font-black uppercase leading-[0.95] tracking-tight text-white [text-shadow:0_2px_24px_rgba(0,0,0,0.65)] sm:text-7xl sm:[text-shadow:none] lg:text-8xl">
             Vishal Prabhu
           </h1>
-          <p className="mt-4 max-w-xl text-base text-zinc-200 sm:text-lg">
+          <p className="mt-5 max-w-[21rem] text-[15px] leading-relaxed text-zinc-100 [text-shadow:0_1px_12px_rgba(0,0,0,0.8)] sm:mt-4 sm:max-w-xl sm:text-lg sm:text-zinc-200 sm:[text-shadow:none]">
             I build websites that bring customers — and edit reels that stop the scroll.
             Pick what you need:
           </p>
 
           {/* Two clear doors */}
-          <div className="mt-7 grid w-full max-w-xl grid-cols-1 gap-3 min-[480px]:grid-cols-2">
+          <div className="mt-6 grid w-full max-w-xl grid-cols-1 gap-3 min-[480px]:grid-cols-2 sm:mt-7">
             <a href="#websites"
               className="flex items-center justify-center gap-2 whitespace-nowrap rounded-2xl bg-purple-600 px-3 py-3.5 text-sm font-bold text-white shadow-lg shadow-purple-600/40 transition hover:bg-purple-500 sm:px-3 sm:py-4 lg:text-base">
               <Globe className="h-5 w-5" /> Need a Website
@@ -119,7 +120,7 @@ export default function Hero() {
         </motion.div>
 
         {pct < 100 && (
-          <div className="absolute bottom-[8.75rem] left-4 z-10 rounded-full bg-black/50 px-3 py-1.5 text-[11px] font-medium text-zinc-300 backdrop-blur md:bottom-5 md:left-8">
+          <div className="absolute bottom-5 left-4 z-10 rounded-full bg-black/50 px-3 py-1.5 text-[11px] font-medium text-zinc-300 backdrop-blur md:bottom-5 md:left-8">
             Loading animation… {pct}%
           </div>
         )}

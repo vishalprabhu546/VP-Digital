@@ -275,7 +275,7 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="bg-[#0b0b10] pb-24 pt-12 text-zinc-400 md:pb-12">
+      <footer className="bg-[#0b0b10] pb-12 pt-12 text-zinc-400">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-6 text-center sm:px-12 lg:px-10 md:flex-row md:text-left">
           <div className="flex items-center gap-3">
             <Image src="/logo.png" alt="VP Digital logo" width={44} height={44} />
@@ -293,22 +293,6 @@ export default function Home() {
         </div>
       </footer>
 
-      <nav className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-4 border-t border-zinc-200 bg-white/95 text-[12px] font-bold text-zinc-700 backdrop-blur md:hidden"
-        aria-label="Quick actions">
-        <a href={waLink("Hi Vishal! I saw your VP Digital website.")} target="_blank" rel="noopener noreferrer"
-          className="flex flex-col items-center gap-0.5 py-2.5 text-emerald-600">
-          <MessageCircle className="h-5 w-5" /> WhatsApp
-        </a>
-        <a href="#websites" className="flex flex-col items-center gap-0.5 py-2.5">
-          <Globe className="h-5 w-5" /> Websites
-        </a>
-        <a href="#editing" className="flex flex-col items-center gap-0.5 py-2.5">
-          <Clapperboard className="h-5 w-5" /> Editing
-        </a>
-        <a href="#contact" className="flex flex-col items-center gap-0.5 py-2.5">
-          <Mail className="h-5 w-5" /> Contact
-        </a>
-      </nav>
 
       <Chatbot />
     </main>
